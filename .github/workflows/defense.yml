@@ -25,6 +25,8 @@ jobs:
 
       - name: Fight tonight's siege
         uses: rim95dev/contribution-defense@v1
+        with:
+          monster: crab
 
       - name: Commit battle result
         run: |
